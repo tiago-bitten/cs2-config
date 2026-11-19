@@ -31,7 +31,7 @@ e em Steam → CS2 → Propriedades → Opções de inicialização coloque:
 ## Resumo
 
 - Sensibilidade: `1` (zoom `1`), `m_yaw 0.022`
-- Mira: estilo 4, tamanho 1.9, espessura 0.9, verde, sem contorno, sem ponto
+- Mira: estilo 5, tamanho 1.9, espessura 0.9, verde, sem contorno, sem ponto
 - Viewmodel: fov 68, offset 1 / 1 / -1
 - fps_max 400, volume 0.2
 - Pulo na rodinha para baixo
