@@ -2,10 +2,15 @@
 
 Minha config do Counter-Strike 2: sensibilidade, mira, viewmodel, HUD, áudio e binds.
 
+## PC de LAN / PC dos outros
+
+Abra **[CONSOLE.md](CONSOLE.md)**, copie a linha e cole no console do CS2. Aplica sens, mira, viewmodel, HUD, áudio e binds de uma vez. O vídeo está numa tabela no mesmo arquivo, para ajustar no menu.
+
 ## Arquivos
 
 | Arquivo | O que é |
 |---|---|
+| `CONSOLE.md` | Tudo numa linha só para colar no console (sem instalar nada) |
 | `autoexec.cfg` | Config principal, executada toda vez que o jogo abre |
 | `treino.cfg` | Config de treino offline (`exec treino` no console) |
 | `cs2_video.txt` | Backup das configurações de vídeo (vai em `Steam\userdata\<id>\730\local\cfg`) |
@@ -30,8 +35,9 @@ e em Steam → CS2 → Propriedades → Opções de inicialização coloque:
 
 ## Resumo
 
-- Sensibilidade: `1` (zoom `1`), `m_yaw 0.022`
+- Sensibilidade: `0.9` (zoom `1`), `m_yaw 0.022`
 - Mira: estilo 5, tamanho 1.9, espessura 0.9, verde, sem contorno, sem ponto
 - Viewmodel: fov 68, offset 1 / 1 / -1
 - fps_max 400, volume 0.2
-- Pulo na rodinha para baixo
+- Pulo no espaço e na rodinha para baixo
+- Granadas: 4 flash, 5 smoke, 6 HE, 7 molotov, 9 decoy, MOUSE5 bomba
